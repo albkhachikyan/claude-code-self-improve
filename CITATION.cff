@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Self-Improve: Claude Code skill that finds repeated mistakes and fixes their cause"
+abstract: "Self-improvement agent for Claude Code: audits past sessions for recurring mistakes, proposes the cheapest fix, and checks it worked. Per-project memory learns from its own errors and loads promoted rules in every session."
+authors:
+  - family-names: Khachikyan
+    given-names: Albert
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/albkhachikyan/claude-code-self-improve"
+url: "https://github.com/albkhachikyan/claude-code-self-improve"
+keywords:
+  - claude-code
+  - skill
+  - self-improve
+  - audit
+  - memory
+  - reflection
+  - hooks
+  - lessons
+  - rules

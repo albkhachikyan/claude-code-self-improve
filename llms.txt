@@ -1,0 +1,16 @@
+# Self-Improve
+
+> Self-Improve is a Claude Code skill and plugin for a project. It audits past sessions for recurring mistakes, corrections and repeated tasks, traces each one to its cause, and proposes the cheapest fix (a memory rule, an edit to CLAUDE.md or a skill, or a script). It checks later whether the mistake stopped. Per-project memory is built in: hooks record errors and corrections as scrubbed episode files with no model cost per turn, and approved rules are rendered to RULES.md and mirrored into Claude Code's native auto-memory, so they load in every session.
+
+Install: `/plugin install self-improve --marketplace albkhachikyan/claude-code-self-improve`. Invoke: `/self-improve <verb>` (verbs: audit, reflect, remember, recall, save, status, forget, init, rebuild, import). License: MIT. Author: Albert Khachikyan.
+
+## Docs
+
+- [README](https://github.com/albkhachikyan/claude-code-self-improve/blob/main/README.md): overview, the audit loop, install, usage, privacy, limits, FAQ
+- [SKILL.md](https://github.com/albkhachikyan/claude-code-self-improve/blob/main/SKILL.md): the verbs, the audit loop and the hard rules the skill follows
+- [Architecture](https://github.com/albkhachikyan/claude-code-self-improve/blob/main/references/architecture.md): audit, layers, threat model, checks, gaps and fixes
+- [Schema](https://github.com/albkhachikyan/claude-code-self-improve/blob/main/references/schema.md): exact paths, fields, regexes, thresholds, exit codes and CLI output
+
+## Optional
+
+- [Task Splitter](https://github.com/albkhachikyan/claude-code-task-splitter): companion skill that routes subtasks to the cheapest capable model and reads project rules into context packets

@@ -1,0 +1,27 @@
+{
+  "name": "self-improve",
+  "displayName": "Self-Improve",
+  "version": "1.0.0",
+  "description": "Self-improvement agent for Claude Code: audits past sessions for recurring mistakes, proposes the cheapest fix, and checks it worked. Per-project memory learns from its own errors and loads promoted rules in every session.",
+  "author": {
+    "name": "Albert Khachikyan",
+    "url": "https://github.com/albkhachikyan"
+  },
+  "homepage": "https://github.com/albkhachikyan/claude-code-self-improve#readme",
+  "repository": "https://github.com/albkhachikyan/claude-code-self-improve",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "self-improve",
+    "audit",
+    "memory",
+    "reflection",
+    "hooks",
+    "lessons",
+    "rules",
+    "auto-memory"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "icon": "./assets/icon.png"
+}

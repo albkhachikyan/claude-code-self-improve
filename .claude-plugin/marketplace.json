@@ -1,0 +1,15 @@
+{
+  "name": "albkhachikyan-self-improve",
+  "description": "Self-Improve for Claude Code, by Albert Khachikyan",
+  "owner": {
+    "name": "Albert Khachikyan",
+    "url": "https://github.com/albkhachikyan"
+  },
+  "plugins": [
+    {
+      "name": "self-improve",
+      "source": "./",
+      "description": "Self-improvement agent for Claude Code: audits past sessions for recurring mistakes, proposes the cheapest fix, and checks it worked. Per-project memory learns from its own errors and loads promoted rules in every session."
+    }
+  ]
+}

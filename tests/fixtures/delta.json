@@ -1,0 +1,1 @@
+{"v":1,"ops":[{"op":"add","kind":"mistake","class":"tooling","trigger":"when running tests","rule":"use pnpm test not npm test","why":"repo uses pnpm","scope":{"files":[],"tools":["Bash"],"commands":["pnpm test"]},"confidence":"observed","evidence":["2026-11-20-aaaaaaaa#0"]}]}
